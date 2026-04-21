@@ -1,0 +1,1466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Database Engineering – Part II | Q&A Solutions</title>
+    <meta name="description" content="Complete solutions for Database Engineering Part II - Focused Short Answer Type Questions with detailed answers, diagrams, and examples.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <div class="bg-orb orb-1"></div>
+        <div class="bg-orb orb-2"></div>
+        <div class="bg-orb orb-3"></div>
+        <div class="bg-grid"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="main-nav">
+        <div class="nav-inner">
+            <div class="nav-brand">
+                <span class="brand-icon">⛁</span>
+                <span class="brand-text">DBE <span class="brand-accent">Solutions</span></span>
+            </div>
+            <div class="nav-links">
+                <a href="#hero" class="nav-link active" data-section="hero">Home</a>
+                <a href="#questions" class="nav-link" data-section="questions">Questions</a>
+                <a href="#topics" class="nav-link" data-section="topics">Topics</a>
+                <a href="part3.html" class="nav-link">Part III</a>
+            </div>
+            <div class="nav-info">
+                <span class="badge">Part II</span>
+                <span class="badge badge-accent">25 Questions</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-content">
+            <div class="hero-badge">GITA Autonomous College, BBSR • 4th Semester Mid Term 2024</div>
+            <h1 class="hero-title">
+                Database <span class="gradient-text">Engineering</span>
+                <br>Part II Solutions
+            </h1>
+            <p class="hero-subtitle">Focused Short Answer Type Questions — Complete solutions with diagrams, examples, and mark-wise answers</p>
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <span class="stat-number">25</span>
+                    <span class="stat-label">Questions</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">2</span>
+                    <span class="stat-label">Marks Each</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">5</span>
+                    <span class="stat-label">Topics</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">4/5</span>
+                    <span class="stat-label">To Attempt</span>
+                </div>
+            </div>
+            <a href="#questions" class="hero-cta" id="start-btn">
+                <span>Explore Solutions</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+            </a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- Topic Filter -->
+    <section id="topics">
+        <div class="container">
+            <h2 class="section-title">Filter by <span class="gradient-text">Topic</span></h2>
+            <div class="topic-filters">
+                <button class="topic-btn active" data-topic="all" id="filter-all">
+                    <span class="topic-icon">📋</span> All Questions
+                    <span class="topic-count">25</span>
+                </button>
+                <button class="topic-btn" data-topic="co1" id="filter-co1">
+                    <span class="topic-icon">🏗️</span> DBMS Fundamentals
+                    <span class="topic-count">5</span>
+                </button>
+                <button class="topic-btn" data-topic="co2" id="filter-co2">
+                    <span class="topic-icon">🔗</span> ER Model & Relational Model
+                    <span class="topic-count">5</span>
+                </button>
+                <button class="topic-btn" data-topic="co3" id="filter-co3">
+                    <span class="topic-icon">🧮</span> Relational Algebra
+                    <span class="topic-count">5</span>
+                </button>
+                <button class="topic-btn" data-topic="co4" id="filter-co4">
+                    <span class="topic-icon">📐</span> Normalization & FD
+                    <span class="topic-count">7</span>
+                </button>
+                <button class="topic-btn" data-topic="co5" id="filter-co5">
+                    <span class="topic-icon">🔄</span> Transactions & Concurrency
+                    <span class="topic-count">3</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Questions Section -->
+    <section id="questions">
+        <div class="container">
+            <h2 class="section-title">Part II — <span class="gradient-text">Solutions</span></h2>
+            <p class="section-desc">Focused Short Answer Type Questions (02 × 4 = 08 Marks) — Answer any four out of five</p>
+
+            <div class="questions-grid">
+
+                <!-- Q1: Types of End Users -->
+                <div class="qa-card" data-topic="co1" data-q="1" id="q1">
+                    <div class="qa-header">
+                        <div class="q-number">Q.i</div>
+                        <div class="q-meta">
+                            <span class="q-marks">2 Marks</span>
+                            <span class="q-co">CO1</span>
+                            <span class="q-bl">BL1</span>
+                        </div>
+                    </div>
+                    <div class="q-text">Discuss different types of end Users.</div>
+                    <div class="answer">
+                        <div class="ans-label">Answer</div>
+                        <div class="ans-content">
+                            <p>End users are people who access the database to query, update, and generate reports. They are classified into the following types:</p>
+                            <div class="concept-grid">
+                                <div class="concept-card">
+                                    <h4>1. Casual (Occasional) End Users</h4>
+                                    <p>Access the database occasionally. They need different information each time and use a sophisticated query language to specify their requests. <em>Example:</em> Middle or high-level managers.</p>
+                                </div>
+                                <div class="concept-card">
+                                    <h4>2. Naive (Parametric) End Users</h4>
+                                    <p>Make up a large portion of database users. Their main job revolves around constantly querying and updating the database using standard canned transactions. <em>Example:</em> Bank tellers, reservation clerks.</p>
+                                </div>
+                                <div class="concept-card">
+                                    <h4>3. Sophisticated End Users</h4>
+                                    <p>These include engineers, scientists, business analysts, etc., who thoroughly familiarize themselves with the DBMS facilities to implement their own applications. They use tools like MATLAB, statistical packages, etc.</p>
+                                </div>
+                                <div class="concept-card">
+                                    <h4>4. Standalone Users</h4>
+                                    <p>Maintain personal databases using ready-made program packages with menu-based or graphics-based interfaces. <em>Example:</em> Tax preparation software users with personal databases.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Q2: DBA -->
+                <div class="qa-card" data-topic="co1" data-q="2" id="q2">
+                    <div class="qa-header">
+                        <div class="q-number">Q.ii</div>
+                        <div class="q-meta">
+                            <span class="q-marks">2 Marks</span>
+                            <span class="q-co">CO1</span>
+                            <span class="q-bl">BL2</span>
+                        </div>
+                    </div>
+                    <div class="q-text">Who is DBA? Discuss the responsibilities of DBA.</div>
+                    <div class="answer">
+                        <div class="ans-label">Answer</div>
+                        <div class="ans-content">
+                            <p><strong>DBA (Database Administrator)</strong> is a person or team responsible for authorizing access to the database, coordinating and monitoring its use, and acquiring software and hardware resources as needed.</p>
+                            <h4>Responsibilities of DBA:</h4>
+                            <div class="info-list">
+                                <div class="info-item">
+                                    <span class="info-icon">1️⃣</span>
+                                    <div>
+                                        <strong>Schema Definition:</strong> Creating the original database schema by executing a set of DDL statements.
+                                    </div>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-icon">2️⃣</span>
+                                    <div>
+                                        <strong>Storage Structure & Access Method:</strong> Deciding storage structures and access methods by writing definitions for internal schema.
+                                    </div>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-icon">3️⃣</span>
+                                    <div>
+                                        <strong>Schema & Physical Organization Modification:</strong> Modifying schema or physical structure to reflect changes or improve performance.
+                                    </div>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-icon">4️⃣</span>
+                                    <div>
+                                        <strong>Granting Authorization:</strong> Granting different types of authorization for data access to users.
+                                    </div>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-icon">5️⃣</span>
+                                    <div>
+                                        <strong>Routine Maintenance:</strong> Backup & recovery, monitoring performance, ensuring adequate disk space, etc.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Q3: Disadvantages of File System -->
+                <div class="qa-card" data-topic="co1" data-q="3" id="q3">
+                    <div class="qa-header">
+                        <div class="q-number">Q.iii</div>
+                        <div class="q-meta">
+                            <span class="q-marks">2 Marks</span>
+                            <span class="q-co">CO1</span>
+                            <span class="q-bl">BL2</span>
+                        </div>
+                    </div>
+                    <div class="q-text">Discuss any four disadvantages of conventional file system approach.</div>
+                    <div class="answer">
+                        <div class="ans-label">Answer</div>
+                        <div class="ans-content">
+                            <p>The conventional file system approach suffers from several major disadvantages:</p>
+                            <div class="table-wrapper">
+                                <table>
+                                    <thead>
+                                        <tr>
+                                            <th>#</th>
+                                            <th>Disadvantage</th>
+                                            <th>Explanation</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>1</td>
+                                            <td><strong>Data Redundancy & Inconsistency</strong></td>
+                                            <td>Same data may be duplicated in multiple files, leading to storage wastage and inconsistent data when one copy is updated but others are not.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2</td>
+                                            <td><strong>Difficulty in Accessing Data</strong></td>
+                                            <td>Conventional file systems do not allow data retrieval in a convenient and efficient manner. A new program needs to be written for each new retrieval task.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>3</td>
+                                            <td><strong>Data Isolation</strong></td>
+                                            <td>Data is scattered in various files with different formats, making it difficult to write new application programs to retrieve the appropriate data.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>4</td>
+                                            <td><strong>Integrity Problems</strong></td>
+                                            <td>Data values stored in the database must satisfy certain consistency constraints. It is difficult to enforce integrity constraints when data is spread across files.</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <p class="note">Other disadvantages include: Atomicity problems, concurrent access anomalies, and security problems.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Q4: Weak Entity Type -->
+                <div class="qa-card" data-topic="co1" data-q="4" id="q4">
+                    <div class="qa-header">
+                        <div class="q-number">Q.iv</div>
+                        <div class="q-meta">
+                            <span class="q-marks">2 Marks</span>
+                            <span class="q-co">CO1</span>
+                            <span class="q-bl">BL2</span>
+                        </div>
+                    </div>
+                    <div class="q-text">What do you understand by Weak entity Type? Differentiate between strong and weak entity type with example.</div>
+                    <div class="answer">
+                        <div class="ans-label">Answer</div>
+                        <div class="ans-content">
+                            <p><strong>Weak Entity Type:</strong> An entity type that does not have a primary key attribute of its own. It is identified by its relationship with another entity (called the <em>owner</em> or <em>identifying</em> entity type) along with its partial key (discriminator).</p>
+                            <p><strong>Example:</strong> A <code>DEPENDENT</code> entity depends on an <code>EMPLOYEE</code> entity. The dependent is identified by the employee's SSN + dependent's name.</p>
+
+                            <div class="table-wrapper">
+                                <table>
+                                    <thead>
+                                        <tr>
+                                            <th>Feature</th>
+                                            <th>Strong Entity</th>
+                                            <th>Weak Entity</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Primary Key</td>
+                                            <td>Has its own primary key</td>
+                                            <td>Does not have a primary key (uses partial key)</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Existence</td>
+                                            <td>Can exist independently</td>
+                                            <td>Depends on owner entity for existence</td>
+                                        </tr>
+                                        <tr>
+                                            <td>ER Notation</td>
+                                            <td>Single-line rectangle</td>
+                                            <td>Double-line rectangle</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Relationship</td>
+                                            <td>Normal relationship (single diamond)</td>
+                                            <td>Identifying relationship (double diamond)</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Example</td>
+                                            <td>EMPLOYEE, DEPARTMENT</td>
+                                            <td>DEPENDENT, BANK_BRANCH</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="diagram-box">
+                                <div class="diagram-title">ER Notation for Weak Entity</div>
+                                <div class="er-diagram-svg">
+                                    <svg viewBox="0 0 600 120" xmlns="http://www.w3.org/2000/svg">
+                                        <rect x="30" y="35" width="140" height="50" rx="4" fill="none" stroke="#60a5fa" stroke-width="2"/>
+                                        <text x="100" y="65" text-anchor="middle" fill="#e2e8f0" font-size="14" font-family="Inter">EMPLOYEE</text>
+
+                                        <rect x="225" y="30" width="130" height="60" rx="4" fill="none" stroke="#f59e0b" stroke-width="2"/>
+                                        <rect x="230" y="35" width="120" height="50" rx="4" fill="none" stroke="#f59e0b" stroke-width="2"/>
+                                        <text x="290" y="65" text-anchor="middle" fill="#e2e8f0" font-size="12" font-family="Inter">HAS_DEPENDENT</text>
+
+                                        <rect x="410" y="30" width="150" height="60" rx="4" fill="none" stroke="#f59e0b" stroke-width="2"/>
+                                        <rect x="415" y="35" width="140" height="50" rx="4" fill="none" stroke="#f59e0b" stroke-width="2"/>
+                                        <text x="485" y="65" text-anchor="middle" fill="#e2e8f0" font-size="14" font-family="Inter">DEPENDENT</text>
+
+                                        <line x1="170" y1="60" x2="225" y2="60" stroke="#94a3b8" stroke-width="2"/>
+                                        <line x1="355" y1="60" x2="410" y2="60" stroke="#94a3b8" stroke-width="2"/>
+                                        <line x1="355" y1="55" x2="410" y2="55" stroke="#94a3b8" stroke-width="2"/>
+
+                                        <text x="100" y="105" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="Inter">Owner Entity</text>
+                                        <text x="290" y="105" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="Inter">Identifying Rel.</text>
+                                        <text x="485" y="105" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="Inter">Weak Entity</text>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Q5: Types of Attributes -->
+                <div class="qa-card" data-topic="co1" data-q="5" id="q5">
+                    <div class="qa-header">
+                        <div class="q-number">Q.v</div>
+                        <div class="q-meta">
+                            <span class="q-marks">2 Marks</span>
+                            <span class="q-co">CO1</span>
+                            <span class="q-bl">BL2</span>
+                        </div>
+                    </div>
+                    <div class="q-text">Discuss various types of attributes in ER model.</div>
+                    <div class="answer">
+                        <div class="ans-label">Answer</div>
+                        <div class="ans-content">
+                            <p>Attributes describe properties of entities. The types of attributes in the ER model are:</p>
+                            <div class="concept-grid">
+                                <div class="concept-card">
+                                    <h4>1. Simple (Atomic) Attribute</h4>
+                                    <p>Cannot be divided into subparts. <em>Example:</em> Age, Gender, SSN.</p>
+                                    <div class="mini-diagram">○ SSN</div>
+                                </div>
+                                <div class="concept-card">
+                                    <h4>2. Composite Attribute</h4>
+                                    <p>Can be divided into smaller sub-parts. <em>Example:</em> Name → (First_Name, Middle_Name, Last_Name).</p>
+                                    <div class="mini-diagram">○ Name ─┬─ First<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├─ Middle<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ Last</div>
+                                </div>
+                                <div class="concept-card">
+                                    <h4>3. Single-Valued Attribute</h4>
+                                    <p>Has a single value for a particular entity. <em>Example:</em> Age of a person.</p>
+                                    <div class="mini-diagram">○ Age</div>
+                                </div>
+                                <div class="concept-card">
+                                    <h4>4. Multi-Valued Attribute</h4>
+                                    <p>Can have a set of values for an entity. Represented with double oval. <em>Example:</em> Phone_Numbers.</p>
+                                    <div class="mini-diagram">◎ Phone_Numbers</div>
+                                </div>
+                                <div class="concept-card">
+                                    <h4>5. Derived Attribute</h4>
+                                    <p>Value can be derived from other attributes. Represented with dashed oval. <em>Example:</em> Age (derived from Date_of_Birth).</p>
+                                    <div class="mini-diagram">◌ Age (from DOB)</div>
+                                </div>
+                                <div class="concept-card">
+                                    <h4>6. Key Attribute</h4>
+                                    <p>Uniquely identifies each entity. Represented with underlined name. <em>Example:</em> <u>SSN</u> in EMPLOYEE.</p>
+                                    <div class="mini-diagram">○ <u>SSN</u></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Q6: Map ER to Relational Schema -->
+                <div class="qa-card" data-topic="co2" data-q="6" id="q6">
+                    <div class="qa-header">
+                        <div class="q-number">Q.vi</div>
+                        <div class="q-meta">
+                            <span class="q-marks">2 Marks</span>
+                            <span class="q-co">CO2</span>
+                            <span class="q-bl">BL3</span>
+                        </div>
+                    </div>
+                    <div class="q-text">Map the following E-R diagrams to relational schemas.</div>
+                    <div class="answer">
+                        <div class="ans-label">Answer</div>
+                        <div class="ans-content">
+                            <p>The ER diagram shows: <strong>PERSON</strong> ─ owns ─ <strong>CAR</strong> ─ participated ─ <strong>ACCIDENT</strong></p>
+
+                            <div class="diagram-box">
+                                <div class="diagram-title">Original ER Diagram (Person-Car-Accident)</div>
+                                <img src="pdf_images/page2_img1.jpeg" alt="ER Diagram: Person-Car-Accident" class="diagram-img">
+                            </div>
+
+                            <h4>Mapped Relational Schemas:</h4>
+                            <div class="code-block">
+                                <div class="code-header">Relational Schemas</div>
+<pre>
+<span class="kw">PERSON</span> (<u>driver-id</u>, name, address)
+
+<span class="kw">CAR</span> (<u>chasisno</u>, model, year)
+
+<span class="kw">ACCIDENT</span> (<u>report-number</u>, location, date)
+
+<span class="kw">OWNS</span> (<u>driver-id</u>, <u>chasisno</u>)
+   driver-id → references PERSON(driver-id)
+   chasisno  → references CAR(chasisno)
+
+<span class="kw">PARTICIPATED</span> (<u>chasisno</u>, <u>report-number</u>, damage-amount)
+   chasisno      → references CAR(chasisno)
+   report-number → references ACCIDENT(report-number)
+</pre>
+                            </div>
+                            <p class="note"><strong>Mapping Rules Applied:</strong> Each strong entity → separate table. M:N relationships (OWNS, PARTICIPATED) → separate relationship tables with foreign keys from both participating entities.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Q7: M:N Mapping -->
+                <div class="qa-card" data-topic="co2" data-q="7" id="q7">
+                    <div class="qa-header">
+                        <div class="q-number">Q.vii</div>
+                        <div class="q-meta">
+                            <span class="q-marks">2 Marks</span>
+                            <span class="q-co">CO2</span>
+                            <span class="q-bl">BL2</span>
+                        </div>
+                    </div>
+                    <div class="q-text">Discuss the rule for mapping M:N relationship type to relational schemas with an example.</div>
+                    <div class="answer">
+                        <div class="ans-label">Answer</div>
+                        <div class="ans-content">
+                            <h4>Mapping Rule for M:N (Many-to-Many) Relationship:</h4>
+                            <div class="info-list">
+                                <div class="info-item">
+                                    <span class="info-icon">📌</span>
+                                    <div><strong>Step 1:</strong> Create a new relation (table) S to represent the M:N relationship.</div>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-icon">📌</span>
+                                    <div><strong>Step 2:</strong> Include the primary keys of both participating entity types as foreign keys in S. Their combination forms the primary key of S.</div>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-icon">📌</span>
+                                    <div><strong>Step 3:</strong> Include any attributes of the M:N relationship as attributes of S.</div>
+                                </div>
+                            </div>
+
+                            <h4>Example:</h4>
+                            <p>Consider STUDENT <em>(M)</em> ── ENROLLS ── <em>(N)</em> COURSE</p>
+
+                            <div class="code-block">
+                                <div class="code-header">Mapped Relations</div>
+<pre>
+<span class="kw">STUDENT</span> (<u>Roll_No</u>, Name, Dept)
+<span class="kw">COURSE</span> (<u>Course_Id</u>, Course_Name, Credits)
+<span class="kw">ENROLLS</span> (<u>Roll_No</u>, <u>Course_Id</u>, Grade)
+   Roll_No   → references STUDENT(Roll_No)
+   Course_Id → references COURSE(Course_Id)
+</pre>
+                            </div>
+                            <p class="note">The ENROLLS table's primary key is the <strong>composite key</strong> {Roll_No, Course_Id}. The attribute Grade belongs to the relationship.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Q8: On Delete Cascade -->
+                <div class="qa-card" data-topic="co2" data-q="8" id="q8">
+                    <div class="qa-header">
+                        <div class="q-number">Q.viii</div>
+                        <div class="q-meta">
+                            <span class="q-marks">2 Marks</span>
+                            <span class="q-co">CO2</span>
+                            <span class="q-bl">BL3</span>
+                        </div>
+                    </div>
+                    <div class="q-text">The following table has two attributes A and C where A is the primary key and C is the foreign key referring to A with on-delete cascade. Which set of tuples must be deleted to preserve referential integrity when the tuple (2, 4) is deleted and why?</div>
+                    <div class="answer">
+                        <div class="ans-label">Answer</div>
+                        <div class="ans-content">
+                            <h4>Given Table:</h4>
+                            <div class="table-wrapper">
+                                <table class="data-table">
+                                    <thead><tr><th>A (PK)</th><th>C (FK → A)</th></tr></thead>
+                                    <tbody>
+                                        <tr class="highlight-delete"><td>2</td><td>4</td></tr>
+                                        <tr><td>3</td><td>4</td></tr>
+                                        <tr><td>4</td><td>3</td></tr>
+                                        <tr class="highlight-delete"><td>5</td><td>2</td></tr>
+                                        <tr class="highlight-delete"><td>7</td><td>2</td></tr>
+                                        <tr class="highlight-delete"><td>9</td><td>5</td></tr>
+                                        <tr><td>6</td><td>4</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <h4>Cascade Deletion Trace:</h4>
+                            <div class="step-flow">
+                                <div class="step">
+                                    <div class="step-num">1</div>
+                                    <div class="step-text">Delete <strong>(2, 4)</strong> → A=2 is removed</div>
+                                </div>
+                                <div class="step-arrow">↓</div>
+                                <div class="step">
+                                    <div class="step-num">2</div>
+                                    <div class="step-text">Tuples with C=2 must cascade: <strong>(5, 2)</strong> and <strong>(7, 2)</strong> are deleted</div>
+                                </div>
+                                <div class="step-arrow">↓</div>
+                                <div class="step">
+                                    <div class="step-num">3</div>
+                                    <div class="step-text">Now A=5 is removed → Tuple with C=5: <strong>(9, 5)</strong> is deleted</div>
+                                </div>
+                                <div class="step-arrow">↓</div>
+                                <div class="step">
+                                    <div class="step-num">4</div>
+                                    <div class="step-text">A=7 and A=9 removed. No more tuples reference them. <strong>Cascade stops.</strong></div>
+                                </div>
+                            </div>
+
+                            <div class="result-box">
+                                <strong>Tuples Deleted:</strong> (2, 4), (5, 2), (7, 2), (9, 5)<br>
+                                <strong>Reason:</strong> ON DELETE CASCADE propagates deletion. When a referenced row (PK value) is deleted, all rows that have a FK pointing to it are also automatically deleted.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Q9: 1:N and M:N Cardinality -->
+                <div class="qa-card" data-topic="co2" data-q="9" id="q9">
+                    <div class="qa-header">
+                        <div class="q-number">Q.ix</div>
+                        <div class="q-meta">
+                            <span class="q-marks">2 Marks</span>
+                            <span class="q-co">CO2</span>
+                            <span class="q-bl">BL2</span>
+                        </div>
+                    </div>
+                    <div class="q-text">Discuss the 1:N and M:N cardinality constraint with example.</div>
+                    <div class="answer">
+                        <div class="ans-label">Answer</div>
+                        <div class="ans-content">
+                            <h4>1:N (One-to-Many) Cardinality:</h4>
+                            <p>An entity in set A can be associated with <strong>many</strong> entities in set B, but an entity in B is associated with <strong>at most one</strong> entity in A.</p>
+                            <div class="example-box">
+                                <strong>Example:</strong> DEPARTMENT (1) ── WORKS_FOR ── (N) EMPLOYEE<br>
+                                One department has many employees, but each employee works for only one department.
+                            </div>
+                            <div class="diagram-box">
+                                <div class="diagram-title">1:N Relationship</div>
+                                <div class="er-diagram-svg">
+                                    <svg viewBox="0 0 500 80" xmlns="http://www.w3.org/2000/svg">
+                                        <rect x="20" y="20" width="130" height="40" rx="4" fill="none" stroke="#60a5fa" stroke-width="2"/>
+                                        <text x="85" y="45" text-anchor="middle" fill="#e2e8f0" font-size="13" font-family="Inter">DEPARTMENT</text>
+                                        <text x="165" y="35" fill="#f59e0b" font-size="12" font-family="Inter">1</text>
+                                        <polygon points="210,40 250,20 290,40 250,60" fill="none" stroke="#a78bfa" stroke-width="2"/>
+                                        <text x="250" y="45" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="Inter">WORKS_FOR</text>
+                                        <text x="300" y="35" fill="#f59e0b" font-size="12" font-family="Inter">N</text>
+                                        <rect x="330" y="20" width="130" height="40" rx="4" fill="none" stroke="#60a5fa" stroke-width="2"/>
+                                        <text x="395" y="45" text-anchor="middle" fill="#e2e8f0" font-size="13" font-family="Inter">EMPLOYEE</text>
+                                        <line x1="150" y1="40" x2="210" y2="40" stroke="#94a3b8" stroke-width="2"/>
+                                        <line x1="290" y1="40" x2="330" y2="40" stroke="#94a3b8" stroke-width="2"/>
+                                    </svg>
+                                </div>
+                            </div>
+
+                            <h4>M:N (Many-to-Many) Cardinality:</h4>
+                            <p>An entity in set A can be associated with <strong>many</strong> entities in set B, and an entity in B can also be associated with <strong>many</strong> entities in A.</p>
+                            <div class="example-box">
+                                <strong>Example:</strong> STUDENT (M) ── ENROLLS ── (N) COURSE<br>
+                                A student can enroll in many courses, and a course can have many students.
+                            </div>
+                            <div class="diagram-box">
+                                <div class="diagram-title">M:N Relationship</div>
+                                <div class="er-diagram-svg">
+                                    <svg viewBox="0 0 500 80" xmlns="http://www.w3.org/2000/svg">
+                                        <rect x="20" y="20" width="120" height="40" rx="4" fill="none" stroke="#60a5fa" stroke-width="2"/>
+                                        <text x="80" y="45" text-anchor="middle" fill="#e2e8f0" font-size="13" font-family="Inter">STUDENT</text>
+                                        <text x="155" y="35" fill="#f59e0b" font-size="12" font-family="Inter">M</text>
+                                        <polygon points="210,40 250,20 290,40 250,60" fill="none" stroke="#a78bfa" stroke-width="2"/>
+                                        <text x="250" y="45" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="Inter">ENROLLS</text>
+                                        <text x="300" y="35" fill="#f59e0b" font-size="12" font-family="Inter">N</text>
+                                        <rect x="340" y="20" width="120" height="40" rx="4" fill="none" stroke="#60a5fa" stroke-width="2"/>
+                                        <text x="400" y="45" text-anchor="middle" fill="#e2e8f0" font-size="13" font-family="Inter">COURSE</text>
+                                        <line x1="140" y1="40" x2="210" y2="40" stroke="#94a3b8" stroke-width="2"/>
+                                        <line x1="290" y1="40" x2="340" y2="40" stroke="#94a3b8" stroke-width="2"/>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Q10: Inner Join -->
+                <div class="qa-card" data-topic="co3" data-q="10" id="q10">
+                    <div class="qa-header">
+                        <div class="q-number">Q.x</div>
+                        <div class="q-meta">
+                            <span class="q-marks">2 Marks</span>
+                            <span class="q-co">CO3</span>
+                            <span class="q-bl">BL2</span>
+                        </div>
+                    </div>
+                    <div class="q-text">Discuss the inner join operations in Relational algebra.</div>
+                    <div class="answer">
+                        <div class="ans-label">Answer</div>
+                        <div class="ans-content">
+                            <p><strong>Inner Join</strong> combines tuples from two relations based on a matching condition. Only tuples that satisfy the condition appear in the result. Tuples with no match are excluded.</p>
+
+                            <h4>Types of Inner Join:</h4>
+                            <div class="concept-grid">
+                                <div class="concept-card">
+                                    <h4>1. Theta Join (⋈<sub>θ</sub>)</h4>
+                                    <p>Joins two relations based on any general condition θ (can use =, <, >, ≤, ≥, ≠).</p>
+                                    <div class="formula">R ⋈<sub>θ</sub> S = σ<sub>θ</sub>(R × S)</div>
+                                    <p><em>Example:</em> R ⋈<sub>R.A > S.B</sub> S</p>
+                                </div>
+                                <div class="concept-card">
+                                    <h4>2. Equi Join</h4>
+                                    <p>A special case of theta join where the condition uses only the <strong>equality (=)</strong> operator. The result contains <em>duplicate</em> columns for the join attributes.</p>
+                                    <div class="formula">R ⋈<sub>R.A = S.B</sub> S</div>
+                                </div>
+                                <div class="concept-card">
+                                    <h4>3. Natural Join (⋈)</h4>
+                                    <p>A special equi join that automatically matches on <strong>all common attribute names</strong> and removes duplicate columns from the result.</p>
+                                    <div class="formula">R ⋈ S</div>
+                                    <p><em>Example:</em> If R(A, B) and S(B, C), then R ⋈ S matches on B and returns (A, B, C).</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Q11: Natural Join vs Equi Join -->
+                <div class="qa-card" data-topic="co3" data-q="11" id="q11">
+                    <div class="qa-header">
+                        <div class="q-number">Q.xi</div>
+                        <div class="q-meta">
+                            <span class="q-marks">2 Marks</span>
+                            <span class="q-co">CO3</span>
+                            <span class="q-bl">BL2</span>
+                        </div>
+                    </div>
+                    <div class="q-text">Differentiate between Natural join and Equi join.</div>
+                    <div class="answer">
+                        <div class="ans-label">Answer</div>
+                        <div class="ans-content">
+                            <div class="table-wrapper">
+                                <table>
+                                    <thead>
+                                        <tr>
+                                            <th>Feature</th>
+                                            <th>Natural Join (⋈)</th>
+                                            <th>Equi Join</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><strong>Condition</strong></td>
+                                            <td>Automatically joins on all common attributes</td>
+                                            <td>Explicitly specified equality condition</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Duplicate Columns</strong></td>
+                                            <td>Removes duplicate columns from result</td>
+                                            <td>Keeps duplicate columns in result</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Operator</strong></td>
+                                            <td>Only uses = (implicit)</td>
+                                            <td>Only uses = (explicit)</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Attribute Names</strong></td>
+                                            <td>Common attributes must have same names</td>
+                                            <td>Attributes can have different names</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Notation</strong></td>
+                                            <td>R ⋈ S</td>
+                                            <td>R ⋈<sub>R.A = S.B</sub> S</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <div class="example-box">
+                                <strong>Example:</strong> Given R(A, <u>B</u>) and S(<u>B</u>, C):<br>
+                                <strong>Natural Join:</strong> R ⋈ S → Result has columns (A, B, C) — column B appears once.<br>
+                                <strong>Equi Join:</strong> R ⋈<sub>R.B=S.B</sub> S → Result has columns (A, R.B, S.B, C) — B appears twice.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Q12: Cartesian Product -->
+                <div class="qa-card" data-topic="co3" data-q="12" id="q12">
+                    <div class="qa-header">
+                        <div class="q-number">Q.xii</div>
+                        <div class="q-meta">
+                            <span class="q-marks">2 Marks</span>
+                            <span class="q-co">CO3</span>
+                            <span class="q-bl">BL3</span>
+                        </div>
+                    </div>
+                    <div class="q-text">Explain Cartesian product operation in relational algebra. Given two relation instances R and S, find R × S.</div>
+                    <div class="answer">
+                        <div class="ans-label">Answer</div>
+                        <div class="ans-content">
+                            <p><strong>Cartesian Product (×):</strong> Combines every tuple from relation R with every tuple from relation S. If R has <em>m</em> tuples and S has <em>n</em> tuples, the result has <em>m × n</em> tuples.</p>
+                            <div class="formula">R × S = { (r, s) | r ∈ R and s ∈ S }</div>
+
+                            <h4>Given Relations:</h4>
+                            <div class="tables-side-by-side">
+                                <div class="table-wrapper compact">
+                                    <p><strong>R</strong></p>
+                                    <table class="data-table">
+                                        <thead><tr><th>A</th><th>B</th></tr></thead>
+                                        <tbody>
+                                            <tr><td>1</td><td>X</td></tr>
+                                            <tr><td>2</td><td>Y</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                                <div class="table-wrapper compact">
+                                    <p><strong>S</strong></p>
+                                    <table class="data-table">
+                                        <thead><tr><th>C</th><th>D</th></tr></thead>
+                                        <tbody>
+                                            <tr><td>10</td><td>S</td></tr>
+                                            <tr><td>20</td><td>I</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+
+                            <h4>Result: R × S (2 × 2 = 4 tuples)</h4>
+                            <div class="table-wrapper">
+                                <table class="data-table">
+                                    <thead><tr><th>A</th><th>B</th><th>C</th><th>D</th></tr></thead>
+                                    <tbody>
+                                        <tr><td>1</td><td>X</td><td>10</td><td>S</td></tr>
+                                        <tr><td>1</td><td>X</td><td>20</td><td>I</td></tr>
+                                        <tr><td>2</td><td>Y</td><td>10</td><td>S</td></tr>
+                                        <tr><td>2</td><td>Y</td><td>20</td><td>I</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Q13: Union and Intersection -->
+                <div class="qa-card" data-topic="co3" data-q="13" id="q13">
+                    <div class="qa-header">
+                        <div class="q-number">Q.xiii</div>
+                        <div class="q-meta">
+                            <span class="q-marks">2 Marks</span>
+                            <span class="q-co">CO3</span>
+                            <span class="q-bl">BL3</span>
+                        </div>
+                    </div>
+                    <div class="q-text">Define Union and Intersection operation in relational algebra. Perform Union, Intersection operations on the given relations.</div>
+                    <div class="answer">
+                        <div class="ans-label">Answer</div>
+                        <div class="ans-content">
+                            <h4>Union (R ∪ S):</h4>
+                            <p>Returns all tuples that are in R, or in S, or in both. Duplicates are eliminated. Both relations must be <em>union compatible</em> (same number of attributes, same domains).</p>
+
+                            <h4>Intersection (R ∩ S):</h4>
+                            <p>Returns only those tuples that appear in <strong>both</strong> R and S.</p>
+
+                            <h4>Given Relations:</h4>
+                            <div class="tables-side-by-side">
+                                <div class="table-wrapper compact">
+                                    <p><strong>R</strong></p>
+                                    <table class="data-table">
+                                        <thead><tr><th>Col-A</th><th>Col-B</th></tr></thead>
+                                        <tbody>
+                                            <tr><td>a1</td><td>b1</td></tr>
+                                            <tr><td>a2</td><td>b2</td></tr>
+                                            <tr><td>a3</td><td>b3</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                                <div class="table-wrapper compact">
+                                    <p><strong>S</strong></p>
+                                    <table class="data-table">
+                                        <thead><tr><th>Col-A</th><th>Col-B</th></tr></thead>
+                                        <tbody>
+                                            <tr><td>a1</td><td>b1</td></tr>
+                                            <tr><td>a2</td><td>b2</td></tr>
+                                            <tr><td>a4</td><td>b4</td></tr>
+                                            <tr><td>a5</td><td>b5</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+
+                            <h4>R ∪ S (Union):</h4>
+                            <div class="table-wrapper">
+                                <table class="data-table">
+                                    <thead><tr><th>Col-A</th><th>Col-B</th></tr></thead>
+                                    <tbody>
+                                        <tr><td>a1</td><td>b1</td></tr>
+                                        <tr><td>a2</td><td>b2</td></tr>
+                                        <tr><td>a3</td><td>b3</td></tr>
+                                        <tr><td>a4</td><td>b4</td></tr>
+                                        <tr><td>a5</td><td>b5</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <h4>R ∩ S (Intersection):</h4>
+                            <div class="table-wrapper">
+                                <table class="data-table">
+                                    <thead><tr><th>Col-A</th><th>Col-B</th></tr></thead>
+                                    <tbody>
+                                        <tr><td>a1</td><td>b1</td></tr>
+                                        <tr><td>a2</td><td>b2</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Q14: Aggregate Functions -->
+                <div class="qa-card" data-topic="co3" data-q="14" id="q14">
+                    <div class="qa-header">
+                        <div class="q-number">Q.xiv</div>
+                        <div class="q-meta">
+                            <span class="q-marks">2 Marks</span>
+                            <span class="q-co">CO3</span>
+                            <span class="q-bl">BL2</span>
+                        </div>
+                    </div>
+                    <div class="q-text">Explain aggregate function in relational algebra with example.</div>
+                    <div class="answer">
+                        <div class="ans-label">Answer</div>
+                        <div class="ans-content">
+                            <p><strong>Aggregate functions</strong> operate on a collection of values and return a single value. In relational algebra, the aggregate operation is denoted by:</p>
+                            <div class="formula"><sub>G</sub>ℱ<sub>F(A)</sub>(R)</div>
+                            <p>Where G = grouping attributes, F = aggregate function, A = attribute, R = relation.</p>
+
+                            <h4>Common Aggregate Functions:</h4>
+                            <div class="table-wrapper">
+                                <table>
+                                    <thead><tr><th>Function</th><th>Description</th><th>Example</th></tr></thead>
+                                    <tbody>
+                                        <tr><td><strong>SUM</strong></td><td>Sum of all values</td><td>ℱ<sub>SUM(Salary)</sub>(EMPLOYEE)</td></tr>
+                                        <tr><td><strong>AVG</strong></td><td>Average of all values</td><td>ℱ<sub>AVG(Salary)</sub>(EMPLOYEE)</td></tr>
+                                        <tr><td><strong>COUNT</strong></td><td>Count of tuples</td><td>ℱ<sub>COUNT(*)</sub>(EMPLOYEE)</td></tr>
+                                        <tr><td><strong>MAX</strong></td><td>Maximum value</td><td>ℱ<sub>MAX(Salary)</sub>(EMPLOYEE)</td></tr>
+                                        <tr><td><strong>MIN</strong></td><td>Minimum value</td><td>ℱ<sub>MIN(Salary)</sub>(EMPLOYEE)</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <div class="example-box">
+                                <strong>Example with Grouping:</strong> Find total salary by department:<br>
+                                <sub>Dno</sub>ℱ<sub>SUM(Salary)</sub>(EMPLOYEE) → Groups employees by Dno and sums salaries in each group.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Q15: FD Inference -->
+                <div class="qa-card" data-topic="co4" data-q="15" id="q15">
+                    <div class="qa-header">
+                        <div class="q-number">Q.xv</div>
+                        <div class="q-meta">
+                            <span class="q-marks">2 Marks</span>
+                            <span class="q-co">CO4</span>
+                            <span class="q-bl">BL2</span>
+                        </div>
+                    </div>
+                    <div class="q-text">Given R(A, B, C, D, E) with FD set F={A→B, A→C, CD→E, B→D, E→A}. Which FDs cannot be inferred from F and why? (a) CD→AC (b) BD→CD (c) BC→CD (d) AC→BC</div>
+                    <div class="answer">
+                        <div class="ans-label">Answer</div>
+                        <div class="ans-content">
+                            <h4>Let's check each FD by computing closures:</h4>
+
+                            <div class="step-solution">
+                                <div class="check-item correct">
+                                    <h4>(a) CD → AC</h4>
+                                    <p>{CD}⁺ = {C, D} → add E (CD→E) → {C, D, E} → add A (E→A) → {A, C, D, E} → add B (A→B) → {A, B, C, D, E}</p>
+                                    <p>Since A, C ∈ {CD}⁺, <strong>CD → AC can be inferred. ✅</strong></p>
+                                </div>
+                                <div class="check-item wrong">
+                                    <h4>(b) BD → CD</h4>
+                                    <p>{BD}⁺ = {B, D} — No FD has BD or B or D on the LHS that gives us C.</p>
+                                    <p>B→D (already have D). We cannot derive C from B or D alone.</p>
+                                    <p><strong>BD → CD CANNOT be inferred. ❌</strong></p>
+                                </div>
+                                <div class="check-item correct">
+                                    <h4>(c) BC → CD</h4>
+                                    <p>{BC}⁺ = {B, C} → add D (B→D) → {B, C, D} → add E (CD→E) → {B, C, D, E} → add A (E→A) → {A, B, C, D, E}</p>
+                                    <p>Since C, D ∈ {BC}⁺, <strong>BC → CD can be inferred. ✅</strong></p>
+                                </div>
+                                <div class="check-item correct">
+                                    <h4>(d) AC → BC</h4>
+                                    <p>{AC}⁺ = {A, C} → add B (A→B) → {A, B, C} → add D (B→D) → {A, B, C, D} → add E (CD→E) → {A, B, C, D, E}</p>
+                                    <p>Since B, C ∈ {AC}⁺, <strong>AC → BC can be inferred. ✅</strong></p>
+                                </div>
+                            </div>
+
+                            <div class="result-box">
+                                <strong>Answer:</strong> Only <strong>(b) BD → CD</strong> cannot be inferred from F, because C cannot be derived from B and D using the given FDs.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Q16: 2NF Check -->
+                <div class="qa-card" data-topic="co4" data-q="16" id="q16">
+                    <div class="qa-header">
+                        <div class="q-number">Q.xvi</div>
+                        <div class="q-meta">
+                            <span class="q-marks">2 Marks</span>
+                            <span class="q-co">CO4</span>
+                            <span class="q-bl">BL2</span>
+                        </div>
+                    </div>
+                    <div class="q-text">Let R(A, B, C, D, E, P, G) be a relational schema with FDs: AB→CD, DE→P, C→E, P→C, B→G. Is R in 2NF? Justify your answer.</div>
+                    <div class="answer">
+                        <div class="ans-label">Answer</div>
+                        <div class="ans-content">
+                            <h4>Step 1: Find the Candidate Key</h4>
+                            <p>Compute {AB}⁺:</p>
+                            <div class="code-block">
+                                <div class="code-header">Closure Computation</div>
+<pre>
+{AB}⁺ = {A, B}
+Apply AB → CD: {A, B, C, D}
+Apply C → E:   {A, B, C, D, E}
+Apply DE → P:  {A, B, C, D, E, P}
+Apply B → G:   {A, B, C, D, E, P, G}
+
+{AB}⁺ = {A, B, C, D, E, P, G} = All attributes
+∴ <span class="kw">AB is a candidate key</span>
+</pre>
+                            </div>
+
+                            <h4>Step 2: Check for 2NF</h4>
+                            <p>A relation is in <strong>2NF</strong> if it is in 1NF and every non-prime attribute is <em>fully functionally dependent</em> on the candidate key (no partial dependency).</p>
+
+                            <div class="check-item wrong">
+                                <h4>Partial Dependency Found!</h4>
+                                <p><strong>B → G:</strong> G is a non-prime attribute, and B is a proper subset of candidate key AB. So G is partially dependent on AB.</p>
+                                <p>This violates 2NF.</p>
+                            </div>
+
+                            <div class="result-box">
+                                <strong>Answer:</strong> R is <strong>NOT in 2NF</strong> because the non-prime attribute G is partially dependent on the candidate key AB (through B → G).
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Q17: Multi-valued Dependencies -->
+                <div class="qa-card" data-topic="co4" data-q="17" id="q17">
+                    <div class="qa-header">
+                        <div class="q-number">Q.xvii</div>
+                        <div class="q-meta">
+                            <span class="q-marks">2 Marks</span>
+                            <span class="q-co">CO4</span>
+                            <span class="q-bl">BL2</span>
+                        </div>
+                    </div>
+                    <div class="q-text">What do you understand by multi valued dependencies? Give an example.</div>
+                    <div class="answer">
+                        <div class="ans-label">Answer</div>
+                        <div class="ans-content">
+                            <p><strong>Multi-Valued Dependency (MVD):</strong> A multi-valued dependency X →→ Y exists in relation R if, for every pair of tuples t1 and t2 in R such that t1[X] = t2[X], there exist tuples t3 and t4 in R such that:</p>
+                            <ul>
+                                <li>t3[X] = t4[X] = t1[X] = t2[X]</li>
+                                <li>t3[Y] = t1[Y] and t3[R-X-Y] = t2[R-X-Y]</li>
+                                <li>t4[Y] = t2[Y] and t4[R-X-Y] = t1[R-X-Y]</li>
+                            </ul>
+                            <p>In simple terms: The set of values of Y depends only on X and is <strong>independent</strong> of the other attributes (R - X - Y).</p>
+                            <p><strong>Notation:</strong> X →→ Y (X multi-determines Y)</p>
+
+                            <h4>Example:</h4>
+                            <p>Consider: <strong>EMP_INFO</strong>(Ename, Course, Hobby)</p>
+                            <div class="table-wrapper">
+                                <table class="data-table">
+                                    <thead><tr><th>Ename</th><th>Course</th><th>Hobby</th></tr></thead>
+                                    <tbody>
+                                        <tr><td>Raj</td><td>DBMS</td><td>Cricket</td></tr>
+                                        <tr><td>Raj</td><td>DBMS</td><td>Music</td></tr>
+                                        <tr><td>Raj</td><td>OS</td><td>Cricket</td></tr>
+                                        <tr><td>Raj</td><td>OS</td><td>Music</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <p>Here <strong>Ename →→ Course</strong> and <strong>Ename →→ Hobby</strong>. The courses and hobbies of an employee are independent of each other.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Q18: Canonical Cover -->
+                <div class="qa-card" data-topic="co4" data-q="18" id="q18">
+                    <div class="qa-header">
+                        <div class="q-number">Q.xviii</div>
+                        <div class="q-meta">
+                            <span class="q-marks">2 Marks</span>
+                            <span class="q-co">CO4</span>
+                            <span class="q-bl">BL2</span>
+                        </div>
+                    </div>
+                    <div class="q-text">What is canonical cover? Explain with a suitable example.</div>
+                    <div class="answer">
+                        <div class="ans-label">Answer</div>
+                        <div class="ans-content">
+                            <p><strong>Canonical Cover (Fc):</strong> A canonical cover of a set of functional dependencies F is a minimal set of FDs that is equivalent to F (i.e., F⁺ = Fc⁺). It has the following properties:</p>
+                            <div class="info-list">
+                                <div class="info-item">
+                                    <span class="info-icon">1️⃣</span>
+                                    <div>No FD in Fc contains an <strong>extraneous attribute</strong> (either on LHS or RHS).</div>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-icon">2️⃣</span>
+                                    <div>Each left side of FD in Fc is <strong>unique</strong> (no two FDs have the same LHS).</div>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-icon">3️⃣</span>
+                                    <div>No FD in Fc is <strong>redundant</strong> (cannot be removed without changing F⁺).</div>
+                                </div>
+                            </div>
+
+                            <h4>Steps to Find Canonical Cover:</h4>
+                            <div class="step-flow">
+                                <div class="step"><div class="step-num">1</div><div class="step-text">Apply <strong>Union Rule</strong>: Combine FDs with same LHS (e.g., A→B and A→C become A→BC)</div></div>
+                                <div class="step-arrow">↓</div>
+                                <div class="step"><div class="step-num">2</div><div class="step-text">Remove <strong>extraneous attributes</strong> from both LHS and RHS of each FD</div></div>
+                                <div class="step-arrow">↓</div>
+                                <div class="step"><div class="step-num">3</div><div class="step-text">Remove <strong>redundant FDs</strong> — those that can be derived from remaining FDs</div></div>
+                            </div>
+
+                            <div class="example-box">
+                                <strong>Example:</strong> F = {A→BC, B→C, AB→D}<br>
+                                <strong>Step 1:</strong> A→BC, B→C, AB→D<br>
+                                <strong>Step 2:</strong> In AB→D, check if B is extraneous: {A}⁺ = {A, B, C, D} (using A→BC, B→C). Since D ∈ {A}⁺, B is extraneous. So AB→D becomes A→D.<br>
+                                <strong>Step 3:</strong> In A→BC, check if C is extraneous: A→B, and B→C gives C. So A→BC becomes A→B.<br>
+                                <strong>Canonical Cover: Fc = {A→BD, B→C}</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Q19: Canonical Cover Computation -->
+                <div class="qa-card" data-topic="co4" data-q="19" id="q19">
+                    <div class="qa-header">
+                        <div class="q-number">Q.xix</div>
+                        <div class="q-meta">
+                            <span class="q-marks">2 Marks</span>
+                            <span class="q-co">CO4</span>
+                            <span class="q-bl">BL3</span>
+                        </div>
+                    </div>
+                    <div class="q-text">Given R(A,B,C) and FD set F = {A→BC, B→AC, C→AB}. Find the canonical cover.</div>
+                    <div class="answer">
+                        <div class="ans-label">Answer</div>
+                        <div class="ans-content">
+                            <h4>Given: F = {A→BC, B→AC, C→AB}</h4>
+
+                            <div class="step-solution">
+                                <div class="solution-step">
+                                    <h4>Step 1: Decompose RHS (Standard Form)</h4>
+                                    <p>A→B, A→C, B→A, B→C, C→A, C→B</p>
+                                </div>
+
+                                <div class="solution-step">
+                                    <h4>Step 2: Check for extraneous attributes on LHS</h4>
+                                    <p>All FDs have single attributes on LHS, so no extraneous attributes possible on LHS.</p>
+                                </div>
+
+                                <div class="solution-step">
+                                    <h4>Step 3: Check for redundant FDs</h4>
+                                    <p><strong>Check A→C:</strong> Remove it. Can we derive A→C from {A→B, B→A, B→C, C→A, C→B}?</p>
+                                    <p>A→B (present) and B→C (present). So A→C by transitivity. <strong>A→C is redundant. Remove it. ✅</strong></p>
+                                    <p><strong>Check B→A:</strong> Remove it. Can we derive B→A from {A→B, B→C, C→A, C→B}?</p>
+                                    <p>B→C (present) and C→A (present). So B→A by transitivity. <strong>B→A is redundant. Remove it. ✅</strong></p>
+                                    <p><strong>Check C→B:</strong> Remove it. Can we derive C→B from {A→B, B→C, C→A}?</p>
+                                    <p>C→A (present) and A→B (present). So C→B by transitivity. <strong>C→B is redundant. Remove it. ✅</strong></p>
+                                </div>
+
+                                <div class="solution-step">
+                                    <h4>Step 4: Combine FDs with same LHS</h4>
+                                    <p>Remaining: {A→B, B→C, C→A}</p>
+                                </div>
+                            </div>
+
+                            <div class="result-box">
+                                <strong>Canonical Cover: Fc = {A → B, B → C, C → A}</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Q20: Closure (EFH)+ -->
+                <div class="qa-card" data-topic="co4" data-q="20" id="q20">
+                    <div class="qa-header">
+                        <div class="q-number">Q.xx</div>
+                        <div class="q-meta">
+                            <span class="q-marks">2 Marks</span>
+                            <span class="q-co">CO4</span>
+                            <span class="q-bl">BL3</span>
+                        </div>
+                    </div>
+                    <div class="q-text">R = (E, F, G, H, I, J, K, L, M, N) and FDs = {{E,F}→{G}, {F}→{I,J}, {E,H}→{K,L}, {K}→{M}, {L}→{N}}. Find (EFH)⁺.</div>
+                    <div class="answer">
+                        <div class="ans-label">Answer</div>
+                        <div class="ans-content">
+                            <h4>Computing {EFH}⁺ step by step:</h4>
+                            <div class="step-flow">
+                                <div class="step">
+                                    <div class="step-num">0</div>
+                                    <div class="step-text">Start: result = <span class="highlight">{E, F, H}</span></div>
+                                </div>
+                                <div class="step-arrow">↓</div>
+                                <div class="step">
+                                    <div class="step-num">1</div>
+                                    <div class="step-text">Apply {E, F} → {G}: EF ⊆ result → add G → result = <span class="highlight">{E, F, G, H}</span></div>
+                                </div>
+                                <div class="step-arrow">↓</div>
+                                <div class="step">
+                                    <div class="step-num">2</div>
+                                    <div class="step-text">Apply {F} → {I, J}: F ⊆ result → add I, J → result = <span class="highlight">{E, F, G, H, I, J}</span></div>
+                                </div>
+                                <div class="step-arrow">↓</div>
+                                <div class="step">
+                                    <div class="step-num">3</div>
+                                    <div class="step-text">Apply {E, H} → {K, L}: EH ⊆ result → add K, L → result = <span class="highlight">{E, F, G, H, I, J, K, L}</span></div>
+                                </div>
+                                <div class="step-arrow">↓</div>
+                                <div class="step">
+                                    <div class="step-num">4</div>
+                                    <div class="step-text">Apply {K} → {M}: K ⊆ result → add M → result = <span class="highlight">{E, F, G, H, I, J, K, L, M}</span></div>
+                                </div>
+                                <div class="step-arrow">↓</div>
+                                <div class="step">
+                                    <div class="step-num">5</div>
+                                    <div class="step-text">Apply {L} → {N}: L ⊆ result → add N → result = <span class="highlight">{E, F, G, H, I, J, K, L, M, N}</span></div>
+                                </div>
+                            </div>
+
+                            <div class="result-box">
+                                <strong>(EFH)⁺ = {E, F, G, H, I, J, K, L, M, N}</strong><br>
+                                Since the closure contains ALL attributes of R, <strong>EFH is a superkey</strong> (and could be a candidate key if no proper subset determines all attributes).
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Q21: MVD -->
+                <div class="qa-card" data-topic="co4" data-q="21" id="q21">
+                    <div class="qa-header">
+                        <div class="q-number">Q.xxi</div>
+                        <div class="q-meta">
+                            <span class="q-marks">2 Marks</span>
+                            <span class="q-co">CO4</span>
+                            <span class="q-bl">BL2</span>
+                        </div>
+                    </div>
+                    <div class="q-text">What do you understand by Multi Valued dependencies (MVD)? Give an example.</div>
+                    <div class="answer">
+                        <div class="ans-label">Answer</div>
+                        <div class="ans-content">
+                            <p><strong>Multi-Valued Dependency (MVD):</strong> An MVD X →→ Y holds in relation R(X, Y, Z) if, for each value of X, the set of values of Y is determined <strong>independent of Z</strong> (and vice versa).</p>
+
+                            <p>Formally: If t1[X] = t2[X], then there must exist tuples t3 and t4 such that:</p>
+                            <ul>
+                                <li>t3[X] = t1[X], t3[Y] = t1[Y], t3[Z] = t2[Z]</li>
+                                <li>t4[X] = t1[X], t4[Y] = t2[Y], t4[Z] = t1[Z]</li>
+                            </ul>
+
+                            <div class="example-box">
+                                <strong>Example:</strong> Consider EMPLOYEE(<u>EmpID</u>, Project, Dependant)<br><br>
+                                <table class="data-table" style="width: auto; margin: 0 auto;">
+                                    <thead><tr><th>EmpID</th><th>Project</th><th>Dependant</th></tr></thead>
+                                    <tbody>
+                                        <tr><td>101</td><td>P1</td><td>Ram</td></tr>
+                                        <tr><td>101</td><td>P1</td><td>Sita</td></tr>
+                                        <tr><td>101</td><td>P2</td><td>Ram</td></tr>
+                                        <tr><td>101</td><td>P2</td><td>Sita</td></tr>
+                                    </tbody>
+                                </table>
+                                <br>
+                                Here: <strong>EmpID →→ Project</strong> and <strong>EmpID →→ Dependant</strong><br>
+                                Projects and dependants of an employee are independent of each other.
+                            </div>
+                            <p class="note">MVDs lead to <strong>4NF violations</strong>. The solution is to decompose R into R1(EmpID, Project) and R2(EmpID, Dependant).</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Q22: 3NF and BCNF -->
+                <div class="qa-card" data-topic="co4" data-q="22" id="q22">
+                    <div class="qa-header">
+                        <div class="q-number">Q.xxii</div>
+                        <div class="q-meta">
+                            <span class="q-marks">2 Marks</span>
+                            <span class="q-co">CO4</span>
+                            <span class="q-bl">BL2</span>
+                        </div>
+                    </div>
+                    <div class="q-text">Define 3NF and BCNF. Give an example of a relation that is in 3NF but not in BCNF.</div>
+                    <div class="answer">
+                        <div class="ans-label">Answer</div>
+                        <div class="ans-content">
+                            <h4>Third Normal Form (3NF):</h4>
+                            <p>A relation R is in 3NF if, for every non-trivial FD X → A in F⁺, at least one of the following holds:</p>
+                            <ul>
+                                <li>X is a <strong>superkey</strong> of R, OR</li>
+                                <li>A is a <strong>prime attribute</strong> (part of some candidate key)</li>
+                            </ul>
+
+                            <h4>Boyce-Codd Normal Form (BCNF):</h4>
+                            <p>A relation R is in BCNF if, for every non-trivial FD X → A in F⁺:</p>
+                            <ul>
+                                <li>X is a <strong>superkey</strong> of R</li>
+                            </ul>
+                            <p class="note">BCNF is stricter than 3NF — it does not allow the "prime attribute" exception.</p>
+
+                            <h4>Example: 3NF but NOT BCNF</h4>
+                            <div class="example-box">
+                                <strong>R(Student, Course, Instructor)</strong><br>
+                                FDs: {Student, Course} → Instructor, Instructor → Course<br><br>
+                                <strong>Candidate Keys:</strong> {Student, Course} and {Student, Instructor}<br><br>
+                                <strong>Check 3NF:</strong> Instructor → Course — Course is a <em>prime attribute</em> (part of candidate key {Student, Course}). ✅ 3NF satisfied.<br><br>
+                                <strong>Check BCNF:</strong> Instructor → Course — Instructor is NOT a superkey. ❌ BCNF violated.
+                            </div>
+
+                            <div class="result-box">
+                                <strong>Conclusion:</strong> The relation is in 3NF (because Course is prime), but NOT in BCNF (because Instructor is not a superkey).
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Q23: Conflict Serializable Schedule -->
+                <div class="qa-card" data-topic="co5" data-q="23" id="q23">
+                    <div class="qa-header">
+                        <div class="q-number">Q.xxiii</div>
+                        <div class="q-meta">
+                            <span class="q-marks">2 Marks</span>
+                            <span class="q-co">CO5</span>
+                            <span class="q-bl">BL2</span>
+                        </div>
+                    </div>
+                    <div class="q-text">What do you mean by conflict serializable schedule? Give an example.</div>
+                    <div class="answer">
+                        <div class="ans-label">Answer</div>
+                        <div class="ans-content">
+                            <p><strong>Conflict Serializable Schedule:</strong> A schedule S is conflict serializable if it is <em>conflict equivalent</em> to some serial schedule. Two schedules are conflict equivalent if the order of every pair of <strong>conflicting operations</strong> is the same in both.</p>
+
+                            <h4>Conflicting Operations:</h4>
+                            <p>Two operations conflict if they:</p>
+                            <ul>
+                                <li>Belong to <strong>different transactions</strong></li>
+                                <li>Access the <strong>same data item</strong></li>
+                                <li>At least one is a <strong>write</strong> operation</li>
+                            </ul>
+
+                            <h4>Testing via Precedence Graph:</h4>
+                            <p>Draw a directed graph with transactions as nodes. Add edge Ti → Tj if Ti has a conflicting operation that appears before Tj's. If the graph has <strong>no cycle</strong>, the schedule is conflict serializable.</p>
+
+                            <div class="example-box">
+                                <strong>Example:</strong><br>
+                                S: R1(X), W2(X), R2(Y), W1(Y)<br><br>
+                                Conflicts: R1(X)-W2(X) → T1→T2, R2(Y)-W1(Y) → T2→T1<br><br>
+                                Precedence Graph: T1 → T2 → T1 (cycle exists!)<br>
+                                <strong>∴ This schedule is NOT conflict serializable.</strong><br><br>
+                                But S': R1(X), W1(Y), R2(Y), W2(X) has precedence graph T1→T2 (no cycle) → <strong>Conflict serializable (equivalent to T1, T2 serial order).</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Q24: View Equivalent Schedules -->
+                <div class="qa-card" data-topic="co5" data-q="24" id="q24">
+                    <div class="qa-header">
+                        <div class="q-number">Q.xxiv</div>
+                        <div class="q-meta">
+                            <span class="q-marks">2 Marks</span>
+                            <span class="q-co">CO5</span>
+                            <span class="q-bl">BL2</span>
+                        </div>
+                    </div>
+                    <div class="q-text">What do you understand by view equivalent schedules?</div>
+                    <div class="answer">
+                        <div class="ans-label">Answer</div>
+                        <div class="ans-content">
+                            <p><strong>View Equivalence:</strong> Two schedules S1 and S2 are said to be <em>view equivalent</em> if the following three conditions hold for every data item Q:</p>
+
+                            <div class="info-list">
+                                <div class="info-item">
+                                    <span class="info-icon">1️⃣</span>
+                                    <div>
+                                        <strong>Initial Read Condition:</strong> If transaction Ti reads the initial value of Q in S1, then Ti must also read the initial value of Q in S2.
+                                    </div>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-icon">2️⃣</span>
+                                    <div>
+                                        <strong>Updated Read Condition:</strong> If Ti reads a value of Q written by Tj in S1, then Ti must also read the value of Q written by Tj in S2.
+                                    </div>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-icon">3️⃣</span>
+                                    <div>
+                                        <strong>Final Write Condition:</strong> If Ti performs the final write of Q in S1, then Ti must also perform the final write of Q in S2.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <p><strong>View Serializable:</strong> A schedule is <em>view serializable</em> if it is view equivalent to some serial schedule.</p>
+
+                            <div class="result-box">
+                                <strong>Key Points:</strong><br>
+                                • Every conflict serializable schedule is also view serializable.<br>
+                                • A view serializable schedule may NOT be conflict serializable (if it has blind writes).<br>
+                                • View serializability ⊇ Conflict serializability
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Q25: Binary Lock and Shared/Exclusive Lock -->
+                <div class="qa-card" data-topic="co5" data-q="25" id="q25">
+                    <div class="qa-header">
+                        <div class="q-number">Q.xxv</div>
+                        <div class="q-meta">
+                            <span class="q-marks">2 Marks</span>
+                            <span class="q-co">CO5</span>
+                            <span class="q-bl">BL2</span>
+                        </div>
+                    </div>
+                    <div class="q-text">Briefly discuss about (i) Binary lock and (ii) Shared/Exclusive lock in the context of Concurrency control.</div>
+                    <div class="answer">
+                        <div class="ans-label">Answer</div>
+                        <div class="ans-content">
+                            <h4>(i) Binary Lock:</h4>
+                            <p>A binary lock can have only two states: <strong>locked (1)</strong> or <strong>unlocked (0)</strong>.</p>
+                            <ul>
+                                <li>If a data item is locked by a transaction, no other transaction can access it.</li>
+                                <li>Two operations: <code>lock_item(X)</code> and <code>unlock_item(X)</code>.</li>
+                                <li>It is <strong>too restrictive</strong> — it does not distinguish between read and write operations. Even concurrent reads are blocked.</li>
+                            </ul>
+                            <div class="code-block">
+                                <div class="code-header">Binary Lock Operations</div>
+<pre>
+<span class="kw">lock_item</span>(X):
+  if LOCK(X) = 0 then
+    LOCK(X) ← 1   // grant lock
+  else
+    wait until LOCK(X) = 0, then lock
+
+<span class="kw">unlock_item</span>(X):
+  LOCK(X) ← 0    // release lock
+</pre>
+                            </div>
+
+                            <h4>(ii) Shared/Exclusive Lock (Read/Write Lock):</h4>
+                            <p>This scheme allows multiple concurrent readers while still protecting writes. Two types of locks:</p>
+
+                            <div class="table-wrapper">
+                                <table>
+                                    <thead>
+                                        <tr>
+                                            <th>Feature</th>
+                                            <th>Shared Lock (S-Lock / Read Lock)</th>
+                                            <th>Exclusive Lock (X-Lock / Write Lock)</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><strong>Purpose</strong></td>
+                                            <td>For reading data</td>
+                                            <td>For writing (updating) data</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Concurrency</strong></td>
+                                            <td>Multiple transactions can hold S-lock simultaneously</td>
+                                            <td>Only one transaction can hold X-lock at a time</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Compatibility</strong></td>
+                                            <td>Compatible with other S-locks</td>
+                                            <td>Not compatible with any lock (S or X)</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <h4>Lock Compatibility Matrix:</h4>
+                            <div class="table-wrapper compact">
+                                <table class="data-table">
+                                    <thead><tr><th></th><th>S-Lock</th><th>X-Lock</th></tr></thead>
+                                    <tbody>
+                                        <tr><td><strong>S-Lock</strong></td><td>✅ Compatible</td><td>❌ Not Compatible</td></tr>
+                                        <tr><td><strong>X-Lock</strong></td><td>❌ Not Compatible</td><td>❌ Not Compatible</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="brand-icon">⛁</span>
+                    <span>DBE Solutions</span>
+                </div>
+                <p class="footer-text">GITA Autonomous College, BBSR — 4th Semester Mid Term Examination 2024</p>
+                <p class="footer-text">Database Engineering — Subject Code: B.Tech</p>
+                <div style="margin-top:16px;">
+                    <a href="part3.html" style="display:inline-flex;align-items:center;gap:8px;padding:10px 24px;border-radius:25px;background:rgba(96,165,250,0.1);border:1px solid rgba(96,165,250,0.2);color:#60a5fa;text-decoration:none;font-size:0.9rem;font-weight:600;transition:all 0.3s ease;">
+                        Part III — Long Answers →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="back-to-top" aria-label="Back to top">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>

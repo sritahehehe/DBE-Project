@@ -1,0 +1,356 @@
+Total pages: 7
+
+===== PAGE 1 =====
+GITA AUTONOMOUS COLLEGE, BBSR 
+(Affiliated to BPUT, Odisha) 
+4th Semester Mid Term Examination 2024 
+(B.Tech) 
+Subject : Database Engineering,  Subject Code : ________________ 
+Time :2 Hours 
+FullMarks :25 
+Instructions : 
+Answer question No. 1 (Part I) which is compulsory, from (Part II) anyfour out of 5 bits 
+and any two from (Part III) out of 3 bits.  
+The figures in the right hand margin indicate marks     
+Part – I Mark
+s BL CO PO 
+01 Short Answer Type Questions (Answer All)  (01 x 9)    
+ i. A    What is data redundancy? What problem it can lead to?   2 1 1,2,3,5,9,10,12  
+ ii.            Explain the differences between schema and instance /state of a                
+data     database  with example   2 1 1,2,3,5,9,10,12  
+ iii. Define  data independence and Explain the difference between 
+logical and physical data independence  3 1 1,2,3,5,9,10,12  
+ iv. What is recursive relationship? Give an example  2 1 1,2,3,5,9,10,12  
+ v. Draw an ER diagram to represent the fact that one employee 
+manages exactly one department(every department is managed 
+). Attach appropriate participation constraint.   3 1 1,2,3,5,9,10,12  
+ vi. What is composite attribute? How is it represented in ER 
+diagram?  2 1 1,2,3,5,9,10,12  
+ vii. Define super Key and candidate Key? Give an examples  1 2 1,2,3,5,9,10,12  
+ viii. Discuss the entity Integrity constraint.  2 2 1,2,3,5,9,10,12  
+ ix. Discuss the referential  Integrity constraint.   2  
+ x. Let E1 and E2 be two entities in an E-R diagram with simple 
+single-valued attributes; R1 & R2 are two relationship between 
+E1 & E2, where R1 is one-to-many and R2 is many-to-many. 
+R1 and R2 do not have any attribute of their own. What the 
+minimum number of tables required to represent this situation 
+in the relational model.   3  
+ 
+2 1,2,3,5,9,10,12  
+ xi. Which one is correct? 
+(A) Primary key Super key Candidate key 
+(B) Candidate key Super key Primary key 
+(C) Primary key Candidate key Super key 
+(D) Super key Primary key Candidate key    
+ 
+ 
+2  
+ 
+ 
+2 1,2,3,5,9,10,12  
+ xii. Discuss  Referential integrity constraint?  2 2 1,2,3,5,9,10,12  
+ xiii. Discuss any one method of mapping 1:1 binary  relationship to 
+relational schema  2 2 1,2,3,5,9,10,12  
+ xiv. What do you understand by union compatible relation?   2 3 1,2,3,5,12 
+ xv. Define intersection operation in relational algebra with  an 
+example.  2 3 1,2,3,5,12 
+ xvi. Write the general form of selection( ) and Projection( Π) 
+operations in relational algebra.  1 3 1,2,3,5,12 
+ xvii. Write the SQL equivalent query of the following relational 
+algebra query 
+ Пename,job (deptno=5 and sal>5000 (EMP))  2 3 1,2,3,5,12 
+ xviii. R∪S –{(R-S)∪(S-R)} equivalent to --------------- . Choose 
+the correct option from below list of option  
+a) R∩ S 
+b) R÷S 
+c) R*S  3 3 1,2,3,5,12 
+
+===== PAGE 2 =====
+d) NONE 
+ xix. What is Functional dependency? Give an example.  2 4 1,2,3,5,12 
+ xx. What is partial dependency? Explain with suitable example  2 4 1,2,3,5,12 
+ xxi. Given R(A,B,C) and FD set F={AB C, CB}. Is R is in 
+BCNF? Justify your answer.  2 4 1,2,3,5,12 
+ xxii. The following FD are given: 
+AB → CD, AF → D, DE → F, C → G, F → E, G→ A. 
+Find  {CF}+  3 4 1,2,3,5,12 
+ xxiii. What is deletion anomalies? Give an example.  2 4 1,2,3,5,12 
+ xxiv. What is transitive dependency? Explain with example.  2 4 1,2,3,5,12 
+ xxv. Using Armstrong axiom show that  
+{X Y, WY → Z} |=WX → Z.  3 4 1,2,3,5,12 
+ xxvi. What is transaction?  1 5 1,2,3,5,12 
+ xxvii. What do you understand by atomicity?  2 5 1,2,3,5,12 
+ xxviii. What do you understand by conflicting operations? Give an 
+example.  2 5 1,2,3,5,12 
+ xxix. What is a schedule? Give an example of a concurrent 
+schedule?   2 5 1,2,3,5,12 
+ xxx. Consider the following transaction involving twobank accounts 
+x and y.(transfer money from one account to other) 
+read (x) ;x : x – 50; write (x) ; read(y); y : y + 50;write(y) 
+In this context Which ACID property saysthat  the sum of the 
+accounts balancex and y before and after successful 
+completion transaction should remain constant.   2 5 1,2,3,5,12 
+Part – II Marks BL CO PO 
+02 Focussed – Short answer type Questions (Answer any four out of 
+five)  (02 x 4)    
+ i.Discuss different types ofend Users.   1 1 1,2,3,5,9,10,12  
+ ii.Who is DBA? Discuss the responsibilities of  DBA  2 1 1,2,3,5,9,10,12  
+ iii.Discuss any four disadvantages of conventional file system 
+approach.   2 1 1,2,3,5,9,10,12 
+ iv.What do understand by Weak entity Type? Differentiate 
+between strong and weak entity type with example.   2 1 1,2,3,5,9,10,12 
+ v.Discuss various types of attributes in ER model  2 1 1,2,3,5,9,10,12 
+ vi.Map  the following  E-R diagrams to relational schemas  
+  3 2 1,2,3,5,9,10,12  
+ vii.Discuss the rule for mapping M:N relationship type to relational 
+schemas with an example.    
+2  
+2 1,2,3,5,9,10,12 
+ viii.The following table has two attributes A and C where A is the 
+primary key and C is the foreign key referring to A with on-
+delete cascade . 
+  A        C              
+                  2       4 
+                  3       4 
+                  4       3 
+                  5       2 
+                  7       2 
+                  9       5 
+                  6       4  
+Which  set of  tuples, must be deleted to preserve the referential  3 2 1,2,3,5,9,10,12 
+
+===== PAGE 3 =====
+integrity whenthe tuple (2, 4) is deleted  and why?  
+ ix.Discuss the 1:N and M:N cardinality constraint with example.  2 2 1,2,3,5,9,10,12  
+ x.Discuss the inner join operations in Relational algebra.  2 3 1,2,3,5,9,10,12  
+ xi.Differentiate between Natural join and Equi join   2 3 1,2,3,5,12 
+ xii.Explain  Cartesian product operation in relational algebra? 
+Below Given two relation instances R and S :  
+ 
+ 
+ 
+ 
+ 
+Find R  X S R A B  S C D 
+ 1 X  
+ 10 S 
+ 2 Y  
+ 20 I 
+ 3 Z  
+    3 3 1,2,3,5,12 
+ xiii.Define Union and  intersection operation in relational algebra. 
+Perform Union, Intersection operations on the following two 
+relations and show  the result. 
+Col-A Col-B  Col-A Col-B 
+a1 b1  a1 b1 
+ a2 b2  a2 b2 
+a3 
+  b3 
+   a4 b4 
+ a5 b5 
+  3 3 1,2,3,5,12 
+ xiv.Explain aggregate function in relational algebra with example.  2 3 1,2,3,5,12 
+ xv.Given a relation scheme R( A, B, C, D,E) with FD set 
+ F={A → B, A → C, CD → E, B → D, E → A} 
+Which of the following functional dependencies cannot be inferred 
+from F and  why?  
+(a) CD → AC (b) BD → CD 
+(c) BC → CD (d) AC → BC  2 4 1,2,3,5,12 
+ xvi.Let R(A, B, C, D, E, P, G) be a relational schema with the following 
+FDs: AB → CD, DE → P, C → E, P → C and B → G. 
+Is R is in 2NF?Justify your answer.   2 4 1,2,3,5,12 
+ xvii.What do you understand by multi valued dependencies? Give an 
+example.  2 4 1,2,3,5,12 
+ xviii.What is canonical cover? Explain with a suitable example.  2 4 1,2,3,5,12 
+ xix.Given R(A,B,C)  and FD set F= { A → BC, B → AC, and C 
+→ AB}. Find the canonical cover   3 4 1,2,3,5,12 
+ xx.R = (E, F, G, H, I, J,K, L, M, N) and the set of functional 
+dependencies={{E, F} → {G}, {F} → {I, J}, {E, H} → {K, L}, 
+{K} → {M}, {L} → {N}}  
+Find   (EFH) +  3 4 1,2,3,5,12 
+ xxi.What do understand by Multi Valued dependencies(MVD). 
+Give an example.  2 4 1,2,3,5,12 
+ xxii.Define 3NF and BCNF. Give an example of a relation that is in 
+3NF but not in BCNF.  2 4 1,2,3,5,12 
+ xxiii.What do you mean by conflict serializable schedule? Give an 
+example.  2 5 1,2,3,5,12 
+ xxiv.What do you understand by view equivalent schedules.  2 5 1,2,3,5,12 
+ xxv.Briefly discuss about  
+i. Binary lock and  
+ii. Shared./Exclusive lock 
+in the context of Concurrency control.   2 5 1,2,3,5,12 
+Part – III Marks  
+BL  
+CO  
+PO 
+ Long Answer type Questions (Answer any two out of three)  (04 x 
+2) 1 1 1,2,3,5,9,10,12 
+03 a).  Discuss the 3-schema architecture.  2 1 1,2,3,5,9,10,12  
+ b) Briefly discuss the various database languages.  2 1 1,2,3,5,9,10,12  
+04 a) Briefly discuss the major components of a database system     
+       
+
+===== PAGE 4 =====
+05 . A university registrar’s office maintains data about the 
+following entities: (a) courses, including number, title, 
+credits, syllabus, and prerequisites; (b) course offerings, 
+including course number, year, semester, section number, 
+instructor(s), timings, and classroom; (c) students, 
+including student-id, name, and program; and (d) 
+instructors, including identification number, name, 
+department, and title.  
+Further, the enrollment of students in courses and grades 
+awarded to students in each course they are enrolled for 
+must be appropriately modeled. 
+Construct an E-R diagram for the registrar’s office. 
+Document all assumptions that you make about the 
+mapping constraints.    
+ 
+ 
+ 
+3  
+ 
+ 
+ 
+1 1,2,3,5,9,10,12  
+06  Develop the ER diagram for the following?     
+  The company is organized into departments. Each 
+department has a unique name, a unique number, and a 
+particular employee who manages the department. We 
+keep track of the start date when that employee began 
+managing the department. A department may have 
+several locations. A department controls a number of 
+projects, each of which has a unique name, a unique 
+number, and a single location. We store each employee’s 
+name, aadhar no, address, salary, gender,  and birth date. 
+An employee is assigned to one department, but may 
+work on several projects, which are not necessarily 
+controlled by the same department. We keep track of the 
+current number of hours per week that an employee 
+works on each project. We also keep track of the direct 
+supervisor of each employee (who is another employee). 
+We want to keep track of the dependents of each 
+employee for insurance purposes. We keep each 
+dependent’s first name, gender, birth date, and 
+relationship to the employee   3 1 1,2,3,5,9,10,12  
+       
+07 a).  Discuss the steps to be followed to map 1: 1 relationship type to 
+relational schema.  2 2 1,2,3,5,9,10,12  
+ b) Construct appropriate relation schemas for  the   following 
+ER schemas  
+ 
+  3 2 1,2,3,5,9,10,12  
+08 a) Discuss the steps to be followed to map n-ary  relationship type 
+to relational schema. Give an example                2 2 1,2,3,5,9,10,12  
+ b) Discuss various types of key constraints in relational model  2 2 1,2,3,5,9,10,12  
+09  Briefly discuss the mapping rules for mapping 1:1, 1:M, M:N 
+and  N-ary  relationship type to relations scheme.  2 2 1,2,3,5,9,10,12  
+       
+10 a) Discuss various symbols used in ER model  2 1 1,2,3,5,9,10,12  
+
+
+===== PAGE 5 =====
+ b) Consider the ER diagram which is part of a BANK database. 
+Each bank can have multiple branches, and each branch can 
+have multipleaccounts and loans. 
+a. List the strong (nonweak) entity types in the ER diagram. 
+b. Is there a weak entity type? If so, give its name, partial key, 
+and identifyingrelationship. 
+c. What constraints do the partial key and the identifying 
+relationship of theweak entity type specify in this diagram? 
+d. List the names of all relationship types, 
+ 
+  2 1 1,2,3,5,9,10,12  
+11 a) What is relational algebra? Briefly discuss selection, projection,  
+union, intersection and minus with example.   2 3 1,2,3,5,12  
+ b) Briefly discuss the various types of inner join operations with 
+example.  2 3 1,2,3,5,12  
+12 a) Briefly discuss about  selection, projection,  union, intersection 
+and division  with example.  2 3 1,2,3,5,12  
+ b) Consider the following  schemas 
+ 
+ 
+ 
+Write relational algebra /SQL queries for the following 
+i. Retrieve the name and address of all employees 
+who work for the ‘Research’ department  
+ii. For every project located in ‘Stafford’, list the 
+project number, the controlling department 
+number, and the department manager’s last 
+name, address and birth date   3 3 1,2,3,5,12  
+13 a) Consider the following relationschemas 
+  Sailor (sid , sname , age, rating) 
+   Boat (bid , bname , color ) 
+  Reserve (sid, bid, date) 
+Express the following queries in relational algebra/sql/TRC . 
+i. Find the name of the sailor whose rating is more than 6. 
+ii. Find the name of the sailor who has reserved boat on 27th  3 3 1,2,3,5,12  
+
+
+===== PAGE 6 =====
+Jan 2016. 
+iii. Find the name of the sailor who has reserved all the boats. 
+iv. Find the name of the sailor who has not  reserved any boats 
+ b) Briefly explain the cross product, difference and division 
+operation in Relation algebra with suitable example.  2 3 1,2,3,5,12  
+14 a) Given  : 
+R(A,B,C)  S(B,C,D) 
+A B C  B C D 
+a c c  c c a 
+a e c  d c a 
+a c d  e d b 
+b d d     
+Find:  
+i. R÷Пc(S)    ii. ПR.B,S.C(A=D(RxS)) 
+iii.ПA(B=e or C=d(R))  iv. ПB,C (R) ПB,C (S)  3 3 1,2,3,5,12  
+ b) Discuss different types of outer join operations.   3 1,2,3,5,12  
+15  What is normalization? Discuss the various types of normal 
+form with suitable example.  2 4 1,2,3,5,12  
+       
+16 a What do understand by dependency preserving 
+decomposition. Given a relation schema R(A,B,C) with 
+FD set F={A B, BC,CA}. Check whether the 
+following decomposition is dependency preserving or not. 
+D={R1(A,B),R2(B,C)}   3 4 1,2,3,5,12  
+ b Let R  (A, B, C, D, E, F) be a relation scheme with FD 
+set={C → F,E → A, EC → D,A → B}.  It has only one 
+candidate key.  Find  it . Also find the  total number of 
+possible super keys.   3 4 1,2,3,5,12  
+17 a What is functional dependency. Explain with example. Briefly 
+Discuss about  
+i. Partial and total dependencies  
+ii. Transitive dependencies 
+iii. Trivial and non trivial dependencies 
+Consider the following relational instance: 
+ 
+Which of the following FD are  definitely false  
+zy,    yz,  xz  3 4 1,2,3,5,12  
+ b Why inference rules are used? State the six inference rule and 
+mention which of them are called as Armstrong Axioms. Using 
+Armstrong axiom prove that 
+{X Y, WY → Z} |=WX → Z.  2 4 1,2,3,5,12  
+18 a Define 2NF and 3NF.   2 4 1,2,3,5,12  
+ b Consider the  relation schema R(A, B, C, D, E, F, G, H, 
+I,J) and the set of functional dependencies  
+F = { {A, B}  {C}, {A}  {D, E}, {B}  {F}, {F} 
+{G, H}, {D}  {I, J} }. Show that AB is a candidate 
+key.  
+Assuming that AB is the only Candidate key R. 
+Decompose R into 2NF  and then to 3NF relations.                  3 4 1,2,3,5,12  
+19 a What is transaction? Discuss the ACID properties  2 5 1,2,3,5,12  
+
+
+===== PAGE 7 =====
+ b Discuss various states of transaction with suitable state 
+transition diagram.  2 5 1,2,3,5,12  
+20 a What is concurrent execution of transaction? Discuss various 
+types of problems(lost Update, dirty read, Incorrect summary) 
+that may occur if concurrency execution is allowed.  2 5 1,2,3,5,12  
+ b What do you understand by conflict serilizability. Check 
+whether the following schedule is conflict serialzable or not.  
+ Read1(x); Write2(x); Write2(y); Read3(y); Read3(z); 
+Write1(z).  3 5 1,2,3,5,12  
+ 
+ 
+ 
+   
